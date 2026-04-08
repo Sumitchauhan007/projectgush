@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gushwork Assignment</title>
+    <meta name="description" content="Responsive product showcase page built with HTML, CSS, and vanilla JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-content">
+        <a class="brand" href="#">
+          <img src="ce5a170c60004b853d7c68fb0ec5bf7ee4e75417 (1).png" alt="Mangalam HDPE Pipes" class="site-logo" />
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="navMenu" aria-label="Primary navigation">
+          <a href="#">About Us</a>
+          <a href="#">Products</a>
+          <a href="#">More</a>
+          <button class="btn btn-primary btn-small">Contact Us</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-hero">
+        <div class="container">
+          <p class="breadcrumbs">Products &gt; Top 10 Pipes &gt; HDPE Pipes</p>
+
+          <div class="hero-grid">
+            <div class="gallery-block">
+              <div class="gallery-stage">
+                <button class="gallery-nav prev" id="prevBtn" aria-label="Previous image">&#8249;</button>
+                <div class="gallery-viewport">
+                  <div class="gallery-track" id="carouselTrack">
+                    <img src="https://picsum.photos/seed/pipe-1/980/640" alt="Industrial pipe manufacturing" />
+                    <img src="https://picsum.photos/seed/pipe-2/980/640" alt="Pipe welding line" />
+                    <img src="https://picsum.photos/seed/pipe-3/980/640" alt="Production quality inspection" />
+                    <img src="https://picsum.photos/seed/pipe-4/980/640" alt="Final product assembly" />
+                  </div>
+                </div>
+                <button class="gallery-nav next" id="nextBtn" aria-label="Next image">&#8250;</button>
+              </div>
+
+              <div class="thumb-row" id="thumbRow">
+                <button class="thumb is-active" data-index="0" aria-label="View image 1"></button>
+                <button class="thumb" data-index="1" aria-label="View image 2"></button>
+                <button class="thumb" data-index="2" aria-label="View image 3"></button>
+                <button class="thumb" data-index="3" aria-label="View image 4"></button>
+              </div>
+            </div>
+
+            <article class="product-info">
+              <div class="cert-strip-wrap" aria-label="Product certifications">
+                <div class="cert-strip">
+                  <div class="cert-chip cert-chip-bis">
+                    <span class="cert-icon cert-icon-bis" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" role="img">
+                        <path d="M12 2L22 12L12 22L2 12Z" fill="#2f5db8"></path>
+                        <circle cx="12" cy="12" r="3" fill="#e6505a"></circle>
+                      </svg>
+                    </span>
+                    <span class="cert-chip-label">BIS Certified</span>
+                  </div>
+                  <div class="cert-chip cert-chip-iso">
+                    <span class="cert-icon cert-icon-iso" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" role="img">
+                        <rect x="2" y="2" width="20" height="20" rx="2" fill="none" stroke="#1e2434" stroke-width="2"></rect>
+                        <path d="M7 7H17V10H10V14H17V17H7Z" fill="#1e2434"></path>
+                      </svg>
+                    </span>
+                    <span class="cert-chip-label">ISO Certified</span>
+                  </div>
+                  <div class="cert-chip cert-chip-ce-fixed">
+                    <span class="cert-icon cert-icon-ce" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" role="img">
+                        <path d="M14 5A7 7 0 1 0 14 19" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"></path>
+                        <path d="M18 5H22M18 12H22M18 19H22" fill="#1e2434" stroke="#111" stroke-width="3" stroke-linecap="round"></path>
+                      </svg>
+                    </span>
+                    <span class="cert-chip-label">CE Certified</span>
+                  </div>
+                </div>
+              </div>
+
+              <h1>Premium HDPE Pipes &amp; Coils for Modern Infrastructure</h1>
+              <ul class="product-points">
+                <li>Leak-proof fusion joints</li>
+                <li>Chemical resistance</li>
+                <li>50+ year service life</li>
+                <li>Flexible installation</li>
+                <li>Reliable insulation</li>
+              </ul>
+
+              <div class="price-cert-block">
+                <div class="price-block">
+                  <p class="price-label">Price Range</p>
+                  <p class="price">Rs. 48,000 - 7,90,000</p>
+
+                  <div class="delivery-tags">
+                    <span class="delivery-tag">Shipping: 6-12 days</span>
+                    <span class="delivery-tag">Returns: If returned within 7 days</span>
+                  </div>
+
+                  <p class="cert-strip-note">Certifications: ISO Certified, BIS Certified</p>
+                </div>
+
+                <div class="actions-block">
+                  <div class="hero-actions">
+                    <button class="btn btn-primary" type="button" data-open-modal="callback">Get Custom Quote</button>
+                    <button class="btn btn-ghost">View Technical Specs &nbsp;&gt;</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <section class="brand-strip" aria-label="Trusted brand partners">
+            <p>Trusted by hundreds of construction groups</p>
+            <div class="brand-logos">
+              <span class="brand-logo-image-wrap">
+                <img src="image 86.png" alt="Euroflex" class="brand-logo-image" />
+              </span>
+              <span class="brand-logo-image-wrap">
+                <img src="image 86.png" alt="Pipeworks" class="brand-logo-image" />
+              </span>
+              <span class="brand-logo-image-wrap">
+                <img src="image 86.png" alt="Aquatech" class="brand-logo-image" />
+              </span>
+              <span class="brand-logo-image-wrap">
+                <img src="image 86.png" alt="Growwell" class="brand-logo-image" />
+              </span>
+              <span class="brand-logo-image-wrap">
+                <img src="image 86.png" alt="Aqualink" class="brand-logo-image" />
+              </span>
+            </div>
+          </section>
+
+        </div>
+      </section>
+
+      <section class="spec-section" id="specs">
+        <div class="container">
+          <h2>Technical Specifications at a Glance</h2>
+          <p>Comprehensive performance data demonstrating quality and engineering excellence.</p>
+
+          <div class="spec-table-wrap">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Parameter</th>
+                  <th>Specification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pipe Diameter Range</td>
+                  <td>20mm to 1600mm (3/4 in to 63 in)</td>
+                </tr>
+                <tr>
+                  <td>Pressure Ratings</td>
+                  <td>PN 2.5, PN 4, PN 6, PN 8, PN 10, PN 12.5, PN 16</td>
+                </tr>
+                <tr>
+                  <td>Standard Dimension Ratio</td>
+                  <td>SDR 33, SDR 26, SDR 21, SDR 17, SDR 13.6, SDR 11</td>
+                </tr>
+                <tr>
+                  <td>Operating Temperature</td>
+                  <td>-40C to +80C (-40F to +176F)</td>
+                </tr>
+                <tr>
+                  <td>Service Life</td>
+                  <td>50+ Years (at 20 degrees C, PN 10)</td>
+                </tr>
+                <tr>
+                  <td>Material Density</td>
+                  <td>0.95 - 0.96 g/cm3</td>
+                </tr>
+                <tr>
+                  <td>Certification Standards</td>
+                  <td>IS 5984, ISO 4427, ASTM D3035</td>
+                </tr>
+                <tr>
+                  <td>Joint Type</td>
+                  <td>Butt Fusion, Electrofusion, Mechanical</td>
+                </tr>
+                <tr>
+                  <td>Coil Lengths</td>
+                  <td>Up to 500m (for smaller diameters)</td>
+                </tr>
+                <tr>
+                  <td>Country of Origin</td>
+                  <td>India</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="spec-download-wrap">
+            <button class="spec-download-btn" type="button" aria-label="Download Full Technical Datasheet" data-open-modal="brochure">
+              <span aria-hidden="true">&#8681;</span>
+              <span>Download Full Technical Datasheet</span>
+            </button>
+          </div>
+
+        </div>
+      </section>
+      <section class="benefits-section" aria-label="Key product benefits">
+            <h2>Built to Last. Engineered to Perform.</h2>
+            <p>From bulk bags to technical threads, Meera delivers precision solutions for every stage of your packaging process.</p>
+
+            <div class="benefits-grid">
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">[]</span>
+                <h3>Superior Chemical Resistance</h3>
+                <p>HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they will not corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive environments.</p>
+              </article>
+
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">@</span>
+                <h3>Exceptional Flexibility and Durability</h3>
+                <p>HDPE pipes absorb pressure and movement better than rigid alternatives, reducing crack risk and supporting long-term operation in dynamic industrial applications.</p>
+              </article>
+
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">#</span>
+                <h3>Leak-Proof Fusion Welding</h3>
+                <p>Heat-fused joints create monolithic pipelines with minimal leakage points, reducing maintenance effort and improving system reliability over time.</p>
+              </article>
+
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">*</span>
+                <h3>Cost-Effective Long-Term Solution</h3>
+                <p>Low lifecycle maintenance, corrosion resistance, and strong durability make HDPE one of the most economical options for demanding infrastructure networks.</p>
+              </article>
+
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">+</span>
+                <h3>Environmentally Sustainable</h3>
+                <p>HDPE is recyclable and efficient to transport due to low weight, helping reduce operational emissions while maintaining performance in real-world conditions.</p>
+              </article>
+
+              <article class="benefit-card">
+                <span class="benefit-icon" aria-hidden="true">=</span>
+                <h3>Certified Quality Assurance</h3>
+                <p>Our products are tested against stringent standards to ensure consistent quality, dependable performance, and safe use across multiple sectors.</p>
+              </article>
+            </div>
+
+            <div class="benefits-cta-wrap">
+              <button class="btn btn-primary" type="button" data-open-modal="callback">Request a Quote</button>
+            </div>
+          </section>
+
+      <section class="faq-section" aria-label="Frequently asked questions">
+        <div class="container">
+          <h2><span>Frequently</span> Asked Questions</h2>
+
+          <div class="faq-list" role="list">
+            <article class="faq-item is-open" role="listitem">
+              <button class="faq-question" type="button" aria-expanded="true">
+                <span>What is the purpose of a laser cutter for sheet metal?</span>
+                <span class="faq-icon" aria-hidden="true">&#8963;</span>
+              </button>
+              <div class="faq-answer">
+                It is designed to cut various types of sheet metal with precision, allowing for intricate designs and shapes that are essential in manufacturing processes.
+              </div>
+            </article>
+
+            <article class="faq-item" role="listitem">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>What are the benefits of using aluminum tubing in manufacturing?</span>
+                <span class="faq-icon" aria-hidden="true">&#8964;</span>
+              </button>
+              <div class="faq-answer">
+                Aluminum tubing offers high strength-to-weight ratio, corrosion resistance, and easier fabrication for industrial and construction applications.
+              </div>
+            </article>
+
+            <article class="faq-item" role="listitem">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>How is aluminum tubing produced?</span>
+                <span class="faq-icon" aria-hidden="true">&#8964;</span>
+              </button>
+              <div class="faq-answer">
+                It is commonly produced through extrusion, drawing, and finishing processes to achieve consistent wall thickness and dimensional accuracy.
+              </div>
+            </article>
+
+            <article class="faq-item" role="listitem">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>What are the common applications of aluminum tubing?</span>
+                <span class="faq-icon" aria-hidden="true">&#8964;</span>
+              </button>
+              <div class="faq-answer">
+                Typical use cases include structural frames, fluid transport systems, automotive parts, furniture, and industrial assemblies.
+              </div>
+            </article>
+
+            <article class="faq-item" role="listitem">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Can aluminum tubing be customized?</span>
+                <span class="faq-icon" aria-hidden="true">&#8964;</span>
+              </button>
+              <div class="faq-answer">
+                Yes, tubing can be customized by alloy type, diameter, wall thickness, finish, and cut length based on specific project requirements.
+              </div>
+            </article>
+          </div>
+
+          <div class="catalogue-cta" aria-label="Catalogue request form">
+            <div class="catalogue-copy">
+              <h3>Want us to email the entire catalogue?</h3>
+              <p>Enter your email and an expert will share the catalogue with you shortly.</p>
+            </div>
+
+            <form class="catalogue-form" action="#" method="post">
+              <label class="sr-only" for="catalogueEmail">Email Address</label>
+              <input id="catalogueEmail" name="email" type="email" placeholder="Email Address" required />
+              <button type="submit">Request Catalogue</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="applications-section" aria-label="Versatile applications">
+        <div class="container">
+          <div class="applications-head">
+            <div>
+              <h2>Versatile Applications Across Industries</h2>
+              <p>From technical textiles to packaging materials, our precision-engineered machinery delivers superior performance across diverse applications.</p>
+            </div>
+
+            <div class="applications-controls" aria-label="Application slider controls">
+              <button id="appsPrev" type="button" aria-label="Previous applications">&#8592;</button>
+              <button id="appsNext" type="button" aria-label="Next applications">&#8594;</button>
+            </div>
+          </div>
+
+          <div class="applications-viewport">
+            <div class="applications-track" id="appsTrack">
+              <article class="application-card">
+                <img src="https://picsum.photos/seed/fishnet-1/640/430" alt="Fishnet manufacturing" />
+                <div class="application-overlay"></div>
+                <div class="application-copy">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="https://picsum.photos/seed/fishnet-2/640/430" alt="Fishnet manufacturing process" />
+                <div class="application-overlay"></div>
+                <div class="application-copy">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="https://picsum.photos/seed/fishnet-3/640/430" alt="Industrial fishnet manufacturing" />
+                <div class="application-overlay"></div>
+                <div class="application-copy">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="https://picsum.photos/seed/fishnet-4/640/430" alt="Fishnet production unit" />
+                <div class="application-overlay"></div>
+                <div class="application-copy">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section" aria-label="Advanced HDPE manufacturing process">
+        <div class="container">
+          <div class="process-intro-card">
+            <h2>Advanced HDPE Pipe Manufacturing Process</h2>
+            <p>Our state-of-the-art extrusion technology ensures consistent quality, optimal material properties, and dimensional accuracy in every pipe we manufacture.</p>
+          </div>
+
+          <div class="process-main-card">
+            <div class="process-tabs" role="tablist" aria-label="Manufacturing stages">
+              <button class="process-tab is-active" type="button" data-step="0" role="tab" aria-selected="true">Raw Material</button>
+              <button class="process-tab" type="button" data-step="1" role="tab" aria-selected="false">Extrusion</button>
+              <button class="process-tab" type="button" data-step="2" role="tab" aria-selected="false">Cooling</button>
+              <button class="process-tab" type="button" data-step="3" role="tab" aria-selected="false">Sizing</button>
+              <button class="process-tab" type="button" data-step="4" role="tab" aria-selected="false">Quality Control</button>
+              <button class="process-tab" type="button" data-step="5" role="tab" aria-selected="false">Marking</button>
+              <button class="process-tab" type="button" data-step="6" role="tab" aria-selected="false">Cutting</button>
+              <button class="process-tab" type="button" data-step="7" role="tab" aria-selected="false">Packaging</button>
+            </div>
+
+            <div class="process-content">
+              <div class="process-copy">
+                <h3 id="processTitle">High-Grade Raw Material Selection</h3>
+                <p id="processDescription">Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains perfect roundness and wall thickness uniformity.</p>
+                <ul id="processBullets">
+                  <li>PE100 grade material</li>
+                  <li>Optimal molecular weight distribution.</li>
+                </ul>
+              </div>
+
+              <div class="process-media">
+                <img id="processImage" src="https://picsum.photos/seed/process-raw/780/460" alt="Raw material stage" />
+                <button class="process-nav prev" id="processPrev" type="button" aria-label="Previous stage">&#8249;</button>
+                <button class="process-nav next" id="processNext" type="button" aria-label="Next stage">&#8250;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section" aria-label="Customer success stories">
+        <div class="container testimonials-header">
+          <h2>Trusted Performance. Proven Results</h2>
+          <p>From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile manufacturing.</p>
+        </div>
+
+        <div class="testimonials-viewport">
+          <div class="testimonials-track">
+            <article class="testimonial-card">
+              <span class="testimonial-quote" aria-hidden="true">&ldquo;</span>
+              <h3>Revolutionized our FIBC production efficiency.</h3>
+              <p>Meera Industries' TFO machines have revolutionized our FIBC production efficiency. Their precision engineering delivers the consistent yarn strength critical for our bulk container applications.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-avatar" aria-hidden="true"></span>
+                <div>
+                  <strong>Johann Mueller</strong>
+                  <span>Production Director</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-quote" aria-hidden="true">&ldquo;</span>
+              <h3>Excellent support for specialized applications.</h3>
+              <p>The durability and performance of Meera's fishnet processing equipment has significantly improved our marine product quality. Excellent support for specialized applications.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-avatar" aria-hidden="true"></span>
+                <div>
+                  <strong>Carlos Mendoza</strong>
+                  <span>Operations Manager</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-quote" aria-hidden="true">&ldquo;</span>
+              <h3>Provides the exact specifications we need!</h3>
+              <p>For our technical textile applications, Meera's specialized machinery provides the exact specifications we need. Their understanding of automotive textile requirements is exceptional.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-avatar" aria-hidden="true"></span>
+                <div>
+                  <strong>Rajesh Kumar</strong>
+                  <span>Manufacturing Head</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-section" aria-label="Complete piping solutions portfolio">
+        <div class="container">
+          <div class="portfolio-head">
+            <h2>Complete Piping Solutions Portfolio</h2>
+            <p>From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile manufacturing.</p>
+          </div>
+
+          <div class="portfolio-grid">
+            <article class="portfolio-card">
+              <h3>HDPE Fittings &amp; Accessories</h3>
+              <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers for seamless pipe connections nsjacs csoancksnc ncscnks ks cnksncks csn csncksncsn cmdsmpfokfpemflkmfosk meoifjoef ef nfeiofeokdpow kenfoejfoekofke kfneojfondsoind vkjdnvvmdo nvonocndfs cdsnoifjoidsj cdnofndfjoi.</p>
+              <img src="https://picsum.photos/seed/portfolio-1/700/380" alt="HDPE fittings and accessories" />
+              <button type="button">Learn More</button>
+            </article>
+
+            <article class="portfolio-card">
+              <h3>Professional Installation Services</h3>
+              <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers for seamless pipe connections nsjacs csoancksnc ncscnks ks cnksncks csn csncksncsn cmdsmpfokfpemflkmfosk meoifjoef ef nfeiofeokdpow kenfoejfoekofke kfneojfondsoind vkjdnvvmdo nvonocndfs cdsnoifjoidsj cdnofndfjoi.</p>
+              <img src="https://picsum.photos/seed/portfolio-2/700/380" alt="Professional installation services" />
+              <button type="button">Learn More</button>
+            </article>
+
+            <article class="portfolio-card">
+              <h3>PE-RT Heating Pipes Use</h3>
+              <p>Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers for seamless pipe connections nsjacs csoancksnc ncscnks ks cnksncks csn csncksncsn cmdsmpfokfpemflkmfosk meoifjoef ef nfeiofeokdpow kenfoejfoekofke kfneojfondsoind vkjdnvvmdo nvonocndfs cdsnoifjoidsj cdnofndfjoi.</p>
+              <img src="https://picsum.photos/seed/portfolio-3/700/380" alt="PE-RT heating pipes" />
+              <button type="button">Learn More</button>
+            </article>
+          </div>
+
+          <div class="portfolio-help">
+            <div>
+              <h4>Didn't find what <span>you're looking for?</span></h4>
+              <p>Talk to our experts for custom solutions and tailored guidance.</p>
+            </div>
+            <button type="button">Talk to an Expert</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="resources-section" aria-label="Resources and downloads">
+        <div class="container">
+          <div class="resources-head">
+            <h2>Resources &amp; Downloads</h2>
+            <p>Get all the technical documentation and resources you need to make informed decisions about our HDPE piping solutions.</p>
+          </div>
+
+          <div class="resources-panel">
+            <div class="resource-row">
+              <span>HDPE Pipe Installation Manual (PDF)</span>
+              <a href="#" aria-label="Download HDPE Pipe Installation Manual PDF">Download PDF <span aria-hidden="true">&#8681;</span></a>
+            </div>
+            <div class="resource-row">
+              <span>Maintenance &amp; Inspection Handbook (PDF)</span>
+              <a href="#" aria-label="Download Maintenance and Inspection Handbook PDF">Download PDF <span aria-hidden="true">&#8681;</span></a>
+            </div>
+            <div class="resource-row">
+              <span>Engineering Specifications Sheet (PDF)</span>
+              <a href="#" aria-label="Download Engineering Specifications Sheet PDF">Download PDF <span aria-hidden="true">&#8681;</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="consultation-section" aria-label="Consultation call to action">
+        <div class="container">
+          <div class="consultation-panel">
+            <div class="consultation-copy">
+              <h2>Ready to Transform Your Textile Manufacturing?</h2>
+              <p>Get a personalized consultation and quote for machinery solutions tailored to your specific production requirements.</p>
+              <div class="consultation-note">
+                <p>For immediate assistance, feel free to give us a direct call at <strong>+91-XXX-XXX-XXXX</strong>. You can also send us a quick email at <a href="mailto:info@meeraiind.com">info@meeraiind.com</a></p>
+              </div>
+            </div>
+
+            <form class="consultation-form" action="#" method="post">
+              <h3>Contact Us Today</h3>
+
+              <label class="sr-only" for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Full Name" />
+
+              <label class="sr-only" for="companyName">Company Name</label>
+              <input id="companyName" name="companyName" type="text" placeholder="Company Name" />
+
+              <label class="sr-only" for="consultEmail">Email Address</label>
+              <input id="consultEmail" name="email" type="email" placeholder="Email Address" />
+
+              <div class="consultation-phone-row">
+                <select aria-label="Country code">
+                  <option selected>+91</option>
+                  <option>+1</option>
+                  <option>+44</option>
+                </select>
+                <input type="tel" name="phone" placeholder="7003026616" />
+              </div>
+
+              <button type="submit">Request Custom Quote</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="brochureModal" aria-hidden="true">
+      <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="brochureModalTitle">
+        <div class="modal-header">
+          <h3 id="brochureModalTitle">Let us email the entire catalogue to you</h3>
+          <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+        </div>
+        <form class="modal-form" action="#" method="post">
+          <label for="brochureEmail">Your Email <span aria-hidden="true">*</span></label>
+          <input id="brochureEmail" name="email" type="email" placeholder="example@gmail.com" required />
+
+          <label for="brochureContact">Your Contact (Optional)</label>
+          <input id="brochureContact" name="contact" type="tel" placeholder="+91-0000000000" />
+
+          <div class="modal-footer">
+            <button class="modal-submit" type="submit">Download Brochure</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="modal-overlay" id="callbackModal" aria-hidden="true">
+      <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="callbackModalTitle">
+        <div class="modal-header">
+          <h3 id="callbackModalTitle">Request a call back</h3>
+          <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+        </div>
+        <form class="modal-form" action="#" method="post">
+          <input name="fullName" type="text" placeholder="Full Name" />
+          <input name="companyName" type="text" placeholder="Company Name" />
+          <input name="email" type="email" placeholder="Email Address" />
+
+          <div class="modal-phone-row">
+            <select aria-label="Country code">
+              <option selected>+91</option>
+              <option>+1</option>
+              <option>+44</option>
+            </select>
+            <input type="tel" name="phone" placeholder="7003026616" />
+          </div>
+
+          <div class="modal-footer">
+            <button class="modal-submit" type="submit">Submit Form</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-top-strip">
+        <div class="footer-logo-wrap">
+          <img src="ce5a170c60004b853d7c68fb0ec5bf7ee4e75417 (1).png" alt="Mangalam HDPE Pipes" class="footer-site-logo" />
+        </div>
+        <p class="footer-headline">Premium <span>HDPE Pipes &amp; Fittings Manufacturer</span> in South India</p>
+      </div>
+
+      <div class="container footer-grid">
+        <section>
+          <h3>About Us</h3>
+          <a href="#">About Us</a>
+        </section>
+
+        <section>
+          <h3>Categories</h3>
+          <a href="#">Packaging Industry Solutions</a>
+          <a href="#">Fishnet Manufacturing</a>
+          <a href="#">PPMF/Tapes and Twines</a>
+          <a href="#">FIBC and Woven Sack</a>
+          <a href="#">Carpet and Rugs Industry</a>
+          <a href="#">Technical Textiles</a>
+        </section>
+
+        <section>
+          <h3>Products</h3>
+          <a href="#">Two For One Twister</a>
+          <a href="#">TPRS Twister Machine</a>
+          <a href="#">Ring Twisting Machines</a>
+          <a href="#">Covering Machines</a>
+          <a href="#">Heat Setting Equipment</a>
+          <a href="#">Servo Controlled Winders</a>
+        </section>
+
+        <section>
+          <h3>Contact</h3>
+          <p>2126, Road No. 2, GIDC Sachin, Surat - 394 230 Gujarat, India</p>
+          <p>+91-XXX-XXX-XXXX</p>
+          <p>info@meeraiind.com</p>
+          <p>support@meeraiind.com</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">x</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>Copyright &copy; 2025 Meera Industries Limited | All Rights Reserved</p>
+        <nav aria-label="Footer legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
